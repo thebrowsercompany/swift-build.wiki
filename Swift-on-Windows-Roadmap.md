@@ -20,6 +20,7 @@ SPM only uses static linking even when specifying `.dynamic`. This is problemati
 ## Docker images
 
 ## More test suites in CI
+We only run a subset of test suites in CI. Among the missing are: `LLBuild`, `sourcekit-lsp`
 
 ## Installer improvements
 - Merge modules for runtime redistribution
