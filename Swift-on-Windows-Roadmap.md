@@ -46,4 +46,6 @@ The Swift package manager needs to be built with itself, as on macOS.
 ## Code generation for 16-bit floating point values
 
 ## CMake support for Swift modules
+
 ## Software Bill of Materials (SBOM)
+For securing against supply chain attacks.
