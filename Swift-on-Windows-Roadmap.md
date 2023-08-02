@@ -5,7 +5,7 @@ Transitioning from [`build-windows-toolchain.bat`](https://github.com/apple/swif
 
 ## C++ interop
 
-## Static and dynamic libraries in the Swift package manager
+## Library support in the Swift package manager
 
 ## Swift code in the compiler
 
@@ -14,7 +14,7 @@ Transitioning from [`build-windows-toolchain.bat`](https://github.com/apple/swif
 - Produce official ARM64 builds
 - Investigate 1h pauses during ARM64 builds
 
-## Build signing support
+## Deeper Code Signing support
 
 ## Docker images
 
@@ -32,9 +32,9 @@ Transitioning from [`build-windows-toolchain.bat`](https://github.com/apple/swif
 ## Bootstrapping the Swift package manager
 The Swift package manager needs to be built with itself, as on macOS.
 
-## Migrating to Swift-native foundation
+## Migrating to SwiftFoundation
 
-## Debug information for async/await
+## Improving debugging async/await frames on Windows
 
 ## Code generation for 16-bit floating point values
 
