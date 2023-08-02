@@ -1,0 +1,39 @@
+This is The Browser Company's view of upcoming work for Swift on Windows, weakly ordered from highest to lowest priority.
+
+## Unifying local and Apple CI build scripts
+Transitioning from [`build-windows-toolchain.bat`](https://github.com/apple/swift/blob/main/utils/build-windows-toolchain.bat) to [`build.ps1`](https://github.com/compnerd/swift-build/blob/main/build.ps1) as a more fully-featured build script that can be used for both local and CI builds. This involves transitioning the Apple CI to Visual Studio 2022 and fixing some MAX_PATH issues arising from a newer version of Python.
+
+## C++ interop
+
+## Static and dynamic libraries in the Swift package manager
+
+## Swift code in the compiler
+
+## ARM64 support
+- Fix bad code generation issues
+- Produce official ARM64 builds
+- Investigate 1h pauses during ARM64 builds
+
+## Build signing support
+
+## Docker images
+
+## More test suites in CI
+
+## Toolchain installer improvements
+
+## Toolchain build performance investigation
+
+## Toolchain size inflation investigation
+
+## Bootstrapping the Swift package manager
+The Swift package manager needs to be built with itself, as on macOS.
+
+## Migrating to Swift-native foundation
+
+## Debug information for async/await
+
+## Code generation for 16-bit floating point values
+
+## CMake support for Swift modules
+## Software Bill of Materials (SBOM)
