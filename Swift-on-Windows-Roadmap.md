@@ -23,7 +23,7 @@ This would unblock using Swift on Windows on Apple hardware via Parallels, which
 ## Docker images
 
 ## More test suites in CI
-We only run a subset of test suites in CI. Among the missing are: `LLBuild`, `sourcekit-lsp`
+We only run a subset of test suites in CI. Among the missing are: [`swift-llbuild`](https://github.com/apple/swift-llbuild), [sourcekit-lsp](https://github.com/apple/sourcekit-lsp) and [`swift-package-manager`](https://github.com/apple/swift-package-manager).
 
 ## Installer improvements
 - Merge modules for runtime redistribution
