@@ -20,6 +20,14 @@ This would unblock using Swift on Windows on Apple hardware via Parallels, which
 
 ## Deeper Code Signing support
 
+As part of distributing Swift based code, it is important to ensure that the language runtime (and compiler) is not tampered with.  Code Signing ensures that the binary being distributed can be trusted.  We currently sign:
+- the cabinet containing the content
+- the MSI
+- the bootstrap engine
+- the bootstrap program
+
+It is advisable to further deepen the chain of trust by signing the individual DLLs and EXEs even though the cabinet itself is signed at the origin.
+
 ## Docker images
 
 ## More test suites in CI
