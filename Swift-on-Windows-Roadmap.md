@@ -28,6 +28,7 @@ We only run a subset of test suites in CI. Among the missing are: `LLBuild`, `so
 - Feature selection
 
 ## Toolchain build performance investigation
+The Windows build has slowed down over the last many months and is now occasionally running into timeouts.
 
 ## Toolchain size inflation investigation
 
