@@ -31,6 +31,7 @@ We only run a subset of test suites in CI. Among the missing are: `LLBuild`, `so
 The Windows build has slowed down over the last many months and is now occasionally running into timeouts.
 
 ## Toolchain size inflation investigation
+The toolchain has been ballooning in size and the installer is now well over 400 MB.
 
 ## Bootstrapping the Swift package manager
 The Swift package manager needs to be built with itself, as on macOS.
