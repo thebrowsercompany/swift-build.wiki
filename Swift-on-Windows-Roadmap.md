@@ -9,6 +9,7 @@ Transitioning from [`build-windows-toolchain.bat`](https://github.com/apple/swif
 SPM only uses static linking even when specifying `.dynamic`. This is problematic because binaries end up running into the PE/COFF exports limits, it inflates the toolchain size with duplicated code, and causes linking warnings during builds.
 
 ## Swift code in the compiler
+More and more parts of the Swift compiler are written in Swift. Supporting this will unblock new optimizations, regular expression support and new error diagnostics, but it will require more space in CI could make build times longer.
 
 ## ARM64 support
 - Fix bad code generation issues
