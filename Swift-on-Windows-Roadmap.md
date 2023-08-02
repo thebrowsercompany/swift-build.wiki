@@ -20,7 +20,10 @@ Transitioning from [`build-windows-toolchain.bat`](https://github.com/apple/swif
 
 ## More test suites in CI
 
-## Toolchain installer improvements
+## Installer improvements
+- Merge modules for runtime redistribution
+- Online installer support
+- Feature selection
 
 ## Toolchain build performance investigation
 
