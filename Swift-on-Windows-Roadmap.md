@@ -1,6 +1,6 @@
 This is The Browser Company's view of upcoming work for Swift on Windows, weakly ordered from highest to lowest priority.
 
-## Unifying local and Apple CI build scripts
+## Build script unification (local and CI)
 Transitioning from [`build-windows-toolchain.bat`](https://github.com/apple/swift/blob/main/utils/build-windows-toolchain.bat) to [`build.ps1`](https://github.com/compnerd/swift-build/blob/main/build.ps1) as a more fully-featured build script that can be used for both local and CI builds. This involves transitioning the Apple CI to Visual Studio 2022 and fixing some MAX_PATH issues arising from a newer version of Python.
 
 ## C++ interop
