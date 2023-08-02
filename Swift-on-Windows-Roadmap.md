@@ -15,6 +15,8 @@ SPM only uses static linking even when specifying `.dynamic`. This is problemati
 - Produce official ARM64 builds
 - Investigate 1h pauses during ARM64 builds
 
+This would unblock using Swift on Windows on Apple hardware via Parallels, which would be useful to macOS-based engineers at Apple and The Browser Company.
+
 ## Deeper Code Signing support
 
 ## Docker images
