@@ -44,8 +44,11 @@ The Windows build has slowed down over the last many months and is now occasiona
 ## Toolchain size inflation investigation
 The toolchain has been ballooning in size and the installer is now well over 400 MB.
 
-## Bootstrapping the Swift package manager
+## Bootstrapping the Swift Package Manager
 The Swift package manager needs to be built with itself, as on macOS.
+
+## nuget support for Swift Package Manager
+The nuget package manager is the default package manager for .NET and is often used to shuffle around binary packages on Windows.  It would be useful to have this be available as part of a system provider to allow us to have SPM be able to consume nuget packages as system provided packages.
 
 ## Migrating to SwiftFoundation
 
