@@ -5,6 +5,8 @@ Transitioning from [`build-windows-toolchain.bat`](https://github.com/apple/swif
 
 ## C++ interop
 
+C++ interop has been enabled in 5.9 and is likely going to play a larger role in the use of Swift in the compiler.  Although we are closer to parity with recent improvements, exceptions and trivial types with non-trivial dtors are still unsupported.  Getting to parity and then working on adding additional functional improvements like virtual method dispatch would simplify C++ interop usability for consumption of dependencies as well was enable Swift in the compiler.
+
 ## Library support in the Swift package manager
 SPM only uses static linking even when specifying `.dynamic`. This is problematic because binaries end up running into the PE/COFF exports limits, it inflates the toolchain size with duplicated code, and causes linking warnings during builds.
 
