@@ -11,7 +11,7 @@ C++ interop has been enabled in 5.9 and is likely going to play a larger role in
 SPM only uses static linking even when specifying `.dynamic`. This is problematic because binaries end up running into the PE/COFF exports limits, it inflates the toolchain size with duplicated code, and causes linking warnings during builds.
 
 ## Swift code in the compiler
-More and more parts of the Swift compiler are written in Swift. Supporting this will unblock new optimizations, regular expression support and new error diagnostics, but it will require more space in CI could make build times longer.
+More and more parts of the Swift compiler are written in Swift and currently excluded from the Windows build. Supporting this will unblock new optimizations, regular expression support, new error diagnostics, and ensure that Swift on Windows evolves alongside other platforms, but it will require more space in CI could make build times longer.
 
 ## ARM64 support
 - Fix bad code generation issues
