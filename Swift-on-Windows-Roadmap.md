@@ -4,7 +4,6 @@ This is The Browser Company's view of upcoming work for Swift on Windows, weakly
 Transitioning from [`build-windows-toolchain.bat`](https://github.com/apple/swift/blob/main/utils/build-windows-toolchain.bat) to [`build.ps1`](https://github.com/compnerd/swift-build/blob/main/build.ps1) as a more fully-featured build script that can be used for both local and CI builds. This involves transitioning the Apple CI to Visual Studio 2022 and fixing some MAX_PATH issues arising from a newer version of Python.
 
 ## C++ interop
-
 C++ interop has been enabled in 5.9 and is likely going to play a larger role in the use of Swift in the compiler.  Although we are closer to parity with recent improvements, exceptions and trivial types with non-trivial dtors are still unsupported.  Getting to parity and then working on adding additional functional improvements like virtual method dispatch would simplify C++ interop usability for consumption of dependencies as well was enable Swift in the compiler.
 
 ## Library support in the Swift package manager
@@ -21,7 +20,6 @@ More and more parts of the Swift compiler are written in Swift and currently exc
 This would unblock using Swift on Windows on Apple hardware via Parallels, which would be useful to macOS-based engineers at Apple and The Browser Company.
 
 ## Deeper Code Signing support
-
 As part of distributing Swift based code, it is important to ensure that the language runtime (and compiler) is not tampered with.  Code Signing ensures that the binary being distributed can be trusted.  We currently sign:
 - the cabinet containing the content
 - the MSI
@@ -39,6 +37,11 @@ We only run a subset of test suites in CI. Among the missing are: [swift-llbuild
 - Merge modules for runtime redistribution
 - Online installer support
 - Feature selection
+
+## Porting DocC
+
+## Improved PDB support for tooling like WPA
+The PDBs produced by the Swift compiler are currently too incomplete to support existing Windows tooling like the Windows Performance Analyzer.
 
 ## Toolchain build performance investigation
 The Windows build has slowed down over the last many months and is now occasionally running into timeouts.
