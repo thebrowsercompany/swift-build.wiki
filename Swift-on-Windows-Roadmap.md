@@ -42,6 +42,10 @@ We only run a subset of test suites in CI. Among the missing are: [swift-llbuild
 
 ## Porting DocC
 
+## Porting backtrace
+
+## Fixing cross compilation to Windows
+
 ## Improved PDB support for tooling like WPA
 The PDBs produced by the Swift compiler are currently too incomplete to support existing Windows tooling like the Windows Performance Analyzer.
 
