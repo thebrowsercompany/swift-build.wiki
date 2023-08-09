@@ -38,6 +38,8 @@ We only run a subset of test suites in CI. Among the missing are: [swift-llbuild
 - Online installer support
 - Feature selection
 
+## Complete XCTest support
+
 ## Porting DocC
 
 ## Improved PDB support for tooling like WPA
