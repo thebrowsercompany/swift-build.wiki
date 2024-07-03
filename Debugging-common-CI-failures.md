@@ -10,7 +10,7 @@ sccache: caused by: thread 'tokio-runtime-worker' panicked at src\lru_disk_cache
 
 To fix this, delete the corrupted caches from GitHub. This can be done from the [caches page](https://github.com/thebrowsercompany/swift-build/actions/caches) or the command line using `gh`. Here's an example of deleting caches related to Android ICU build steps in Powershell:
 
-```
+```powershell
 gh cache list -k sccache-Android- --limit 100 --json key --jq '.[] | .key' | `
     Select-String -Pattern "-icu" | `
     %{ gh cache delete $_ }
