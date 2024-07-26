@@ -11,7 +11,7 @@ We generally try to minimize the diff between `swift-toolchain.yml` in this repo
 
 # Testing workflow changes
 
-To trigger one off CI builds using the same powerful BCNY-managed runners as our scheduled builds, without any local changes, use `schedule-swift-toolchain.yml`. For example:
+To trigger a CI build on-demand using the same powerful BCNY-owned runners as our scheduled builds, without any local changes, use `schedule-swift-toolchain.yml`. For example:
 
 ```
 gh workflow run 'schedule-swift-toolchain.yml' -R thebrowsercompany/swift-build 
