@@ -7,7 +7,7 @@ There are several GitHub actions workflows used to build the toolchain:
 | schedule-swift-toolchain.yml | Runs `swift-toolchain.yml` every few hours. |
 | swift-toolchain.yml | The core workflow that powers the others. |
 
-We generally try to minimize the diff between `swift-toolchain.yml` in this repository and `compnerd/swift-build` to a minimum, with all major development taking place in `compnerd/swift-build`. Ideally the files remain identical on the `main` branch.
+We generally try to minimize the diff between `swift-toolchain.yml` in this repository and `compnerd/swift-build`, with all major development taking place in `compnerd/swift-build`. Ideally the files remain identical on the `main` branch.
 
 # Testing workflow changes
 
