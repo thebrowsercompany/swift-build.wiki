@@ -35,7 +35,7 @@ If you are on a git branch you can also use:
 gh workflow run 'schedule-swift-toolchain.yml' -R thebrowsercompany/swift-build -r $(git branch --show-current)
 ```
 
-For more control over the set of runners and workflow inputs, run `swift-toolchain.yml` directly. Workflow inputs can be specified using the `gh` client's `-f` parameter which can be set multiple times with different key-value pairs. For example:
+For more control over workflow inputs, run `swift-toolchain.yml` directly. Workflow inputs can be specified using the `gh` client's `-f` parameter which can be set multiple times with different key-value pairs. For example:
 
 
 ```
