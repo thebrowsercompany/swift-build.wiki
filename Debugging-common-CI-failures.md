@@ -15,3 +15,14 @@ gh cache list -k sccache-Android- --limit 100 --json key --jq '.[] | .key' | `
     Select-String -Pattern "-icu" | `
     %{ gh cache delete $_ }
 ```
+
+We sometimes notice that the cache corruption returns when building for Android. It is often the case that the cache is simply not large enough.
+To fix this, simply increase the maximum cache size on the corresponding `compnerd/sccache-action` invocation:
+
+```
+ - name: Setup sccache
+   uses: compnerd/ccache-action@sccache-0.7.4
+     with:
+       max-size: 150M
+       ...
+```
