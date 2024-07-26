@@ -9,7 +9,7 @@ There are several GitHub actions workflows used to build the toolchain:
 
 We generally try to minimize the diff between `swift-toolchain.yml` in this repository and `compnerd/swift-build` to a minimum, with all major development taking place in `compnerd/swift-build`. Ideally the files remain identical on the `main` branch.
 
-# Testing Workflow Changes
+# Testing workflow changes
 
 To trigger one off CI builds using the same powerful BCNY-managed runners as our scheduled builds, without any local changes, use `schedule-swift-toolchain.yml`. For example:
 
