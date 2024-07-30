@@ -23,9 +23,6 @@ To test local changes, commit them and push them to a remote ref, then trigger t
 git commit -m "Commit my changes"
 git push origin HEAD:refs/heads/username/my-changes
 gh workflow run 'schedule-swift-toolchain.yml' -R thebrowsercompany/swift-build -r username/my-changes
-
-# .. Iterate on the changes ..
-
 # Remove the branch after testing.
 git push origin -d username/my-changes
 ```
