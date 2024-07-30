@@ -27,7 +27,8 @@ gh workflow run 'schedule-swift-toolchain.yml' -R thebrowsercompany/swift-build 
 git push origin -d username/my-changes
 ```
 
-If you are already working on a local Git branch, then you can also use:
+If you are already working on a local Git branch and you've pushed your changes to the remote, then you can also
+run this command to trigger the workflow on the same branch:
 
 ```
 gh workflow run 'schedule-swift-toolchain.yml' -R thebrowsercompany/swift-build -r $(git branch --show-current)
